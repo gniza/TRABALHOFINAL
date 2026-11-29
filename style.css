@@ -1,0 +1,214 @@
+body {
+    margin: 0;
+    background-color: #f2f4f7;
+    color: #1c2430;
+    font-family: 'Poppins', Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Menu igual em todas as páginas */
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1c2430;
+    padding: 15px 40px;
+}
+
+.logo {
+    color: #ff8b1f;
+    font-size: 22px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.menu a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 25px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s;
+}
+
+.menu a:hover,
+.menu a.ativo {
+    border-bottom-color: #ff8b1f;
+}
+
+.conteudo {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    animation: aparecer 0.8s;
+}
+
+h1,
+h2 {
+    color: #1c2430;
+}
+
+h1 {
+    font-size: 36px;
+}
+
+h2 {
+    border-left: 5px solid #ff8b1f;
+    padding-left: 10px;
+}
+
+.caixa {
+    background-color: #ffffff;
+    padding: 20px 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.botao {
+    display: inline-block;
+    background-color: #ff8b1f;
+    color: #ffffff;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.botao:hover {
+    background-color: #1c2430;
+}
+
+/* Página inicial */
+.apresentacao {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.foto-perfil {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 5px solid #ff8b1f;
+    animation: flutuar 3s infinite;
+}
+
+/* A lista começa escondida e aparece pelo JavaScript */
+.lista-habilidades {
+    display: none;
+}
+
+.lista-habilidades li {
+    margin-bottom: 5px;
+}
+
+/* Página de projetos */
+.lista-projetos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.projeto {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    border-top: 5px solid #ff8b1f;
+    transition: transform 0.3s;
+}
+
+.projeto:hover {
+    transform: translateY(-5px);
+}
+
+.projeto h3 {
+    margin-top: 0;
+}
+
+/* Página de contato */
+.lista-contatos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.contato h2 {
+    margin-top: 0;
+}
+
+/* Rodapé igual em todas as páginas */
+.rodape {
+    text-align: center;
+    background-color: #1c2430;
+    color: #ffffff;
+    padding: 20px;
+}
+
+.rodape p {
+    margin: 0 0 10px;
+}
+
+.rodape-links a {
+    color: #ff8b1f;
+    margin: 0 10px;
+}
+
+/* Animações */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes flutuar {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* Celular */
+@media (max-width: 700px) {
+    .cabecalho {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .menu {
+        margin-top: 10px;
+    }
+
+    .menu a {
+        margin: 0 10px;
+    }
+
+    .apresentacao {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .lista-projetos,
+    .lista-contatos {
+        grid-template-columns: 1fr;
+    }
+}

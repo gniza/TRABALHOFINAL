@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriel Niza | Início</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <a class="logo" href="index.html">Gabriel Niza</a>
+        <nav class="menu">
+            <a class="ativo" href="index.html">Início</a>
+            <a href="projetos.html">Projetos</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main class="conteudo">
+
+        <section class="apresentacao">
+            <img class="foto-perfil" src="imagens/foto-perfil.jpg" alt="Foto de perfil do Gabriel Niza Lanssoni">
+            <div>
+                <h1>Olá! Eu sou o Gabriel.</h1>
+                <p>
+                    Meu nome é Gabriel Niza Lanssoni. Sou estudante e estou aprendendo a criar
+                    sites com HTML, CSS e JavaScript.
+                </p>
+                <a class="botao" href="projetos.html">Ver meus projetos</a>
+                <button class="botao" onclick="darBoasVindas()">Dizer olá</button>
+                <p id="boas-vindas"></p>
+            </div>
+        </section>
+
+        <section class="caixa">
+            <h2>Sobre mim</h2>
+            <p>
+                Comecei pelo HTML, fazendo páginas simples, e depois aprendi a deixar
+                tudo mais bonito com CSS. Agora estou estudando JavaScript para deixar
+                as páginas interativas.
+            </p>
+        </section>
+
+        <section class="caixa">
+            <h2>Habilidades</h2>
+            <button class="botao" onclick="mostrarHabilidades()">Mostrar habilidades</button>
+            <ul class="lista-habilidades" id="lista-habilidades">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Git e GitHub</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <p>&copy; 2026 Gabriel Niza Lanssoni</p>
+        <nav class="rodape-links">
+            <a href="https://www.linkedin.com/in/gabrielniza/" target="_blank">LinkedIn</a>
+            <a href="https://github.com/gniza" target="_blank">GitHub</a>
+            <a href="mailto:gabrielniza83@gmail.com">Gmail</a>
+        </nav>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
